@@ -1,6 +1,4 @@
-# Contributing to the project Guidelines
-
-## Create a new branch
+# Create a new branch
 
 Change \<branch-name> to the name of the branch you want to create.
 
@@ -39,7 +37,7 @@ If already working on a remote branch, you can pull the latest changes from it a
 git checkout -b <branch-name> origin/<branch-name>
 ```
 
-## To commit and push your changes
+# To commit and push your changes
 
 Add your changes to the staging area, commit them with a meaningful message (try to relate your commits to an issue) and push them to the repo.
 
@@ -62,10 +60,10 @@ git commit -m "partial progress on issue #<issue-number>"
 git commit -m "<reserved-word> #<issue-number>"
 ```
 
-## Please create a pull request
+# Please create a pull request
 
 Then go to the repo and create a pull request, but wait for at least two reviews before merging your branch to the main branch.
 
-## Be creative and share ideas :smile:
+# Be creative and share ideas :smile:
 
 If you have a request or believe something can be improved, feel free to open an issue and discuss it with the team. The project is still in its early stages, so we're open to any suggestions.

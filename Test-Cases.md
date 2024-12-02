@@ -1,10 +1,8 @@
-# List of test cases
-
-## Important Notes
+# Important Notes
 
 1. :bangbang: For the tests to run successfully, the `DEBUG` setting in the env variables must be set to `True`. In case it's not defined it will default to `False` and the tests will fail. :bangbang:
 
-## Index
+# Index
 
 1. [Health Check](#health-check)
 1. [Logs](#logs)
@@ -16,16 +14,16 @@
 1. [Websocket](#websocket)
 1. [User](#user)
 
-## Health Check
+# Health Check
 
 **Location:** `main/tests.py`
 
-### `test_health_check`
+## `test_health_check`
 
 - **Description:** Verify that the health check endpoint returns a `200 OK` response.
 - **Expected Outcome:** The health check endpoint returns a `200 OK` response.
 
-## Logs
+# Logs
 
 **Location:** `main/tests.py`
 
@@ -36,7 +34,7 @@
 3. Creates 1 active admin user.
 4. Creates 1 inactive admin user.
 
-### `test_logs_success`
+## `test_logs_success`
 
 - **Description:** Test successful scenarios for the  endpoint.
 - **Checks:**
@@ -48,7 +46,7 @@
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_logs_fail`
+## `test_logs_fail`
 
 - **Description:** Validate error scenarios for the  endpoint.
 - **Checks:**
@@ -64,7 +62,7 @@
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-## Game
+# Game
 
 **Location:** `rental/tests/test_game.py`
 
@@ -96,7 +94,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
     - **Xbox**: Set start time to the first play (`a01656583`).
     - **Futbolito 1**: Set start time to the play (`a01656585`).
 
-### `test_setUp Game`
+## `test_setUp Game`
 
 - **Description:** Verify that the `setUp` method initializes the required data properly.
 - **Expected Outcome:**
@@ -104,7 +102,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_game_created`
+## `test_game_created`
 
 - **Description:** Ensure that games are created correctly with expected properties.
 - **Expected Outcome:**
@@ -113,7 +111,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_game__get_plays`
+## `test_game__get_plays`
 
 - **Description:** Verify that `_get_plays` returns the correct plays for each game.
 - **Expected Outcome:**
@@ -121,7 +119,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_game__end_all_plays`
+## `test_game__end_all_plays`
 
 - **Description:** Test the functionality of `_end_all_plays` to ensure all associated plays are marked as ended.
 - **Expected Outcome:**
@@ -129,7 +127,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_games_api_read_list_success`
+## `test_games_api_read_list_success`
 
 - **Description:** Test the API's ability to list games successfully.
 - **Checks:**
@@ -139,7 +137,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_games_api_read_list_fail`
+## `test_games_api_read_list_fail`
 
   **Description:** Verify failure scenarios when listing games via the API.
   **Checks:**
@@ -148,7 +146,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_games_api_create_success`
+## `test_games_api_create_success`
 
 - **Description:** Ensure that an admin user can create a game successfully via the API.
 - **Expected Outcome:**
@@ -158,7 +156,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_games_api_create_fail`
+## `test_games_api_create_fail`
 
 - **Description:** Test failure scenarios when creating a game via the API.
 - **Checks:**
@@ -170,7 +168,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_games_api_read_detail_success`
+## `test_games_api_read_detail_success`
 
 - **Description:** Verify that game details can be read successfully by different types of users.
 - **Expected Outcome:**
@@ -180,7 +178,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_games_api_read_detail_fail`
+## `test_games_api_read_detail_fail`
 
 - **Description:** Verify that reading game details fails under invalid conditions.
 - **Expected Outcome:**
@@ -189,7 +187,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_games_api_update_success`
+## `test_games_api_update_success`
 
 - **Description:** Verify that game attributes can be updated successfully by an admin user.
 - **Expected Outcome:**
@@ -199,7 +197,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_games_api_update_fail`
+## `test_games_api_update_fail`
 
 - **Description:** Verify that updating a game fails under invalid conditions.
 - **Expected Outcome:**
@@ -211,7 +209,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_games_api_delete_success`
+## `test_games_api_delete_success`
 
 - **Description:** Verify that a game can be deleted successfully by an admin user.
 - **Expected Outcome:**
@@ -219,7 +217,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_games_api_delete_fail`
+## `test_games_api_delete_fail`
 
 - **Description:** Verify that deleting a game fails under invalid conditions.
 - **Checks:**
@@ -231,7 +229,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_games_api_end_all_plays_success`
+## `test_games_api_end_all_plays_success`
 
 - **Description:** Verify that all plays of a game can be ended successfully by authorized users.
 - **Expected Outcome:**
@@ -240,7 +238,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_games_api_end_all_plays_fail`
+## `test_games_api_end_all_plays_fail`
 
 - **Description:** Verify that ending all plays fails under invalid conditions.
 - **Expected Outcome:**
@@ -249,7 +247,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_games_api_read_null_image`
+## `test_games_api_read_null_image`
 
 - **Description:** Verify that a game with no image can be read successfully.
 - **Expected Outcome:**
@@ -257,7 +255,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-## Image
+# Image
 
 **Location:** `rental/tests/test_image.py`
 
@@ -272,7 +270,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
     - User 3 is an inactive admin user.
 3. Creates an image to use in the tests via the `createImage` helper function.
 
-### `test_images_api_read_list_success`
+## `test_images_api_read_list_success`
 
 - **Description:** Verify that an authenticated admin user can retrieve the list of all images.
 - **Checks:**
@@ -282,7 +280,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_images_api_read_list_fail`
+## `test_images_api_read_list_fail`
 
 - **Description:** Verify access restrictions for listing images.
 - **Checks:**
@@ -292,7 +290,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_images_api_read_detail_success`
+## `test_images_api_read_detail_success`
 
 - **Description:** Verify that an authenticated admin user can retrieve details of an image.
 - **Checks:**
@@ -303,7 +301,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_images_api_read_detail_fail`
+## `test_images_api_read_detail_fail`
 
 - **Description:** Verify access restrictions for retrieving image details.
 - **Checks:**
@@ -313,7 +311,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_images_api_create_success`
+## `test_images_api_create_success`
 
 - **Description:** Verify that an authenticated admin user can create an image.
 - **Checks:**
@@ -323,7 +321,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_images_api_create_fail`
+## `test_images_api_create_fail`
 
 - **Description:** Verify access restrictions for creating images.
 - **Checks:**
@@ -333,7 +331,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_images_api_update_fail`
+## `test_images_api_update_fail`
 
 - **Description:** Verify that updating an image is not allowed, even for an authenticated admin user.
 - **Checks:**
@@ -343,7 +341,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_images_api_delete_success`
+## `test_images_api_delete_success`
 
 - **Description:** Verify that an authenticated admin user can delete an image.
 - **Checks:**
@@ -353,7 +351,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_images_api_delete_fail`
+## `test_images_api_delete_fail`
 
 - **Description:** Verify access restrictions for deleting images.
 - **Checks:**
@@ -363,7 +361,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-## Play
+# Play
 
 **Location:** `rental/tests/test_play.py`
 
@@ -395,7 +393,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 5. Creates 1 sanction:
     - Sanction for student **a01656588** due to "No regresar el juego", ending in 1 day.
 
-### `test_setUp`
+## `test_setUp`
 
 - **Description:** Verify that the sample data is correctly set up.
 - **Checks:**
@@ -415,7 +413,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_play_created`
+## `test_play_created`
 
 - **Description:** Verify that plays are correctly created and associated with the correct students and games.
 - **Checks:**
@@ -429,7 +427,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_read_list_success`
+## `test_plays_api_read_list_success`
 
 - **Description:** Verify that a list of plays can be retrieved successfully by both admin and non-admin users.
 - **Checks:**
@@ -438,7 +436,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_read_list_fail`
+## `test_plays_api_read_list_fail`
 
 - **Description:** Verify that listing plays fails under invalid conditions.
 - **Checks:**
@@ -447,7 +445,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_create_success_case_1`
+## `test_plays_api_create_success_case_1`
 
 - **Description:** Verify that creating a play works when the game has no active plays, and the game start time is correctly set.
 - **Expected Outcome:**
@@ -457,7 +455,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_create_success_case_2`
+## `test_plays_api_create_success_case_2`
 
 - **Description:** Verify that creating a play works when the game has active plays, and the game's start time does not change unless required.
 - **Expected Outcome:**
@@ -467,7 +465,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_create_fail_case_1`
+## `test_plays_api_create_fail_case_1`
 
 - **Description:** Verify that creating a play fails if the student is already playing a game.
 - **Checks:**
@@ -475,7 +473,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_create_fail_case_2`
+## `test_plays_api_create_fail_case_2`
 
 - **Description:** Verify that creating a play fails if the student has already played today.
 - **Checks:**
@@ -483,7 +481,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_create_fail_case_3`
+## `test_plays_api_create_fail_case_3`
 
 - **Description:** Verify that creating a play fails if the student has already played 3 times this week.
 - **Checks:**
@@ -491,7 +489,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_create_fail_case_4`
+## `test_plays_api_create_fail_case_4`
 
 - **Description:** Verify that creating a play fails if the student has sanctions.
 - **Checks:**
@@ -499,7 +497,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_create_fail_case_5`
+## `test_plays_api_create_fail_case_5`
 
 - **Description:** Verify that creating a play fails if the game has expired (50 minutes or more).
 - **Checks:**
@@ -507,7 +505,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_create_fail_case_6`
+## `test_plays_api_create_fail_case_6`
 
 - **Description:** Verify that creating a play fails if the game does not exist.
 - **Checks:**
@@ -515,7 +513,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_create_fail_case_7`
+## `test_plays_api_create_fail_case_7`
 
 - **Description:** Verify that creating a play fails if the student ID does not match the required format.
 - **Checks:**
@@ -523,7 +521,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_create_fail_case_8`
+## `test_plays_api_create_fail_case_8`
 
 - **Description:** Verify that creating a play fails if the user is unauthenticated.
 - **Checks:**
@@ -531,7 +529,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_create_fail_case_9`
+## `test_plays_api_create_fail_case_9`
 
 - **Description:** Verify that creating a play fails if the user is inactive.
 - **Checks:**
@@ -539,7 +537,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_read_detail_success`
+## `test_plays_api_read_detail_success`
 
 - **Description:** Verify that a play can be read successfully by both admin and non-admin users.
 - **Checks:**
@@ -548,7 +546,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_read_detail_fail`
+## `test_plays_api_read_detail_fail`
 
 - **Description:** Verify that reading a play fails under invalid conditions.
 - **Checks:**
@@ -557,7 +555,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_update_success`
+## `test_plays_api_update_success`
 
 - **Description:** Verify that the play game field can be updated successfully by an admin user and a non-admin user.
 - **Checks:**
@@ -567,7 +565,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_update_success_case_1`
+## `test_plays_api_update_success_case_1`
 
 - **Description:** Test case when the game field is updated to a game with no active plays.
 - **Checks:**
@@ -576,7 +574,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_update_success_case_2`
+## `test_plays_api_update_success_case_2`
 
 - **Description:** Test case when the game field is updated to a game with active plays and time under 50 minutes.
 - **Checks:**
@@ -585,7 +583,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_update_success_case_3`
+## `test_plays_api_update_success_case_3`
 
 - **Description:** Test case when the play hasn’t ended yet, and the play time hasn’t passed 50 minutes.
 - **Checks:**
@@ -594,7 +592,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_update_fail`
+## `test_plays_api_update_fail`
 
 - **Description:** Verify that updating a play fails under invalid conditions.
 - **Checks:**
@@ -604,7 +602,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_update_fail_case_1`
+## `test_plays_api_update_fail_case_1`
 
 - **Description:** Test case when the game field is updated to a game with active plays and time over 50 minutes.
 - **Checks:**
@@ -612,7 +610,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_update_fail_case_2`
+## `test_plays_api_update_fail_case_2`
 
 - **Description:** Test case when the play game field is updated from a game with time over 50 minutes.
 - **Checks:**
@@ -620,7 +618,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_update_fail_case_3`
+## `test_plays_api_update_fail_case_3`
 
 - **Description:** Test case when the play time has passed 50 minutes.
 - **Checks:**
@@ -628,7 +626,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_update_fail_case_4`
+## `test_plays_api_update_fail_case_4`
 
 - **Description:** Test case when the play is being updated via the PUT method, which is not allowed.
 - **Checks:**
@@ -637,7 +635,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_delete_success`
+## `test_plays_api_delete_success`
 
 - **Description:** Verify that a play can be deleted successfully by both admin and non-admin users.
 - **Checks:**
@@ -647,7 +645,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_plays_api_delete_fail`
+## `test_plays_api_delete_fail`
 
 - **Description:** Verify that deleting a play fails under invalid conditions.
 - **Checks:**
@@ -657,7 +655,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-## Sanction
+# Sanction
 
 **Location:** `rental/tests/test_sanction.py`
 
@@ -683,7 +681,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
     - Sanctions ending time is 1 day after.
     - Students with sanctions are [a01656588, a01656583]
 
-### `test_sanctions_api_read_list_success`
+## `test_sanctions_api_read_list_success`
 
 - **Description:** Ensure that an authenticated user can read all sanctions.
 - **Expected Outcome:**
@@ -692,7 +690,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_sanctions_api_read_list_fail`
+## `test_sanctions_api_read_list_fail`
 
 - **Description:** Test scenarios for failing to read sanctions.
 - **Checks:**
@@ -701,7 +699,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_sanctions_api_create_success`
+## `test_sanctions_api_create_success`
 
 - **Description:** Validate successful creation of sanctions.
 - **Checks:**
@@ -710,7 +708,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_sanctions_api_create_fail`
+## `test_sanctions_api_create_fail`
 
 - **Description:** Test cases for unsuccessfully creating a sanction.
 - **Checks:**
@@ -720,14 +718,14 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_sanctions_api_read_detail_success`
+## `test_sanctions_api_read_detail_success`
 
 - **Description:** Ensure that an authenticated user can read a specific sanction.
 - **Expected Outcome:** The response status code should be `200 OK`.
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_sanctions_api_read_detail_fail`
+## `test_sanctions_api_read_detail_fail`
 
 - **Description:** Test scenarios where reading a sanction fails.
 - **Checks:**
@@ -736,7 +734,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_sanctions_update_fail`
+## `test_sanctions_update_fail`
 
 - **Description:** Test scenarios for failing to update a sanction.
 - **Checks:**
@@ -744,14 +742,14 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_sanctions_update_success`
+## `test_sanctions_update_success`
 
 - **Description:** Verify that an authenticated user can update an existing sanction.
 - **Expected Outcome:** The response status code should be `200 OK`.
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_delete_sanction_success`
+## `test_delete_sanction_success`
 
 - **Description:** Ensure that a user can delete a specific sanction.
 - **Expected Outcome:**
@@ -760,7 +758,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_delete_sanction_fail`
+## `test_delete_sanction_fail`
 
 - **Description:** Test failure scenarios for deleting a sanction.
 - **Checks:**
@@ -769,7 +767,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-## Student
+# Student
 
 **Location:** `rental/tests/test_student.py`
 
@@ -785,7 +783,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 5. Creates 1 sanction.
     - Sanction is assigned to student 3 and the ended play.
 
-### `test_setUp Student`
+## `test_setUp Student`
 
 - **Description:** Ensure the `setUp` method correctly initializes the sample data for users, students, games, plays, and sanctions.
 - **Expected Outcome:**
@@ -797,7 +795,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_student_created`
+## `test_student_created`
 
 - **Description:** Verify that students were correctly created with the right attributes and that their `forgoten_id` field is set to `False`.
 - **Checks:**
@@ -807,7 +805,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_student__is_playing`
+## `test_student__is_playing`
 
 - **Description:** Test the `_is_playing()` method for students, which determines if a student is currently playing.
 - **Checks:**
@@ -816,7 +814,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_student__get_played_today`
+## `test_student__get_played_today`
 
 - **Description:** Validate the `_get_played_today()` method that counts the number of plays a student has made today.
 - **Checks:**
@@ -826,7 +824,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_student__get_weekly_plays`
+## `test_student__get_weekly_plays`
 
 - **Description:** Verify the `_get_weekly_plays()` method to ensure it returns the number of plays a student has made within the current week.
 - **Checks:**
@@ -836,7 +834,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_student__get_sanctions_number`
+## `test_student__get_sanctions_number`
 
 - **Description:** Test the `_get_sanctions_number()` method to count the number of sanctions a student has received.
 - **Checks:**
@@ -845,14 +843,14 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_students_api_read_list_success`
+## `test_students_api_read_list_success`
 
 - **Description:** Ensure an authenticated admin can list all students via the API.
 - **Expected Outcome:** The admin user should successfully retrieve a list of all 3 students.
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_students_api_read_list_fail`
+## `test_students_api_read_list_fail`
 
 - **Description:** Validate API response when a non-authenticated or non-admin user tries to list all students.
 - **Checks:**
@@ -861,7 +859,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_students_api_create_success`
+## `test_students_api_create_success`
 
 - **Description:** Verify that an authenticated admin can successfully create a student via the API.
 - **Checks:**
@@ -870,7 +868,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_students_api_create_fail`
+## `test_students_api_create_fail`
 
 - **Description:** Validate failure cases for creating a student via the API.
 - **Checks:**
@@ -880,14 +878,14 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_students_api_read_detail_success`
+## `test_students_api_read_detail_success`
 
 - **Description:** Ensure an authenticated admin can successfully retrieve a student's details via the API.
 - **Expected Outcome:** The API should return the correct student details such as `id`, `name`, and `forgoten_id`.
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_students_api_read_detail_fail`
+## `test_students_api_read_detail_fail`
 
 - **Description:** Test failure scenarios when trying to read a student's details via the API.
 - **Checks:**
@@ -897,14 +895,14 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_students_api_delete_success`
+## `test_students_api_delete_success`
 
 - **Description:** Verify that an admin can successfully delete a student via the API.
 - **Expected Outcome:** The student should be deleted, and the total number of students should decrease by 1.
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_students_api_delete_fail`
+## `test_students_api_delete_fail`
 
 - **Description:** Test failure scenarios when trying to delete a student via the API.
 - **Checks:**
@@ -915,11 +913,11 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-## Websocket
+# Websocket
 
 **Location:** `rental/tests/test_websocket.py`
 
-### `test_consumer`
+## `test_consumer`
 
 - **Description:** Test the WebSocket consumer for handling updates.
 - **Steps:**
@@ -940,7 +938,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-## User
+# User
 
 **Location:** `user/tests.py`
 
@@ -950,14 +948,14 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 2. Creates 1 active admin user.
 3. Creates 1 inactive admin user.
 
-### `test_setUp User`
+## `test_setUp User`
 
 - **Description:** Verify that the `setUp` method creates the expected number of users.
 - **Expected Outcome:** Three users are created.
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_user_created`
+## `test_user_created`
 
 - **Description:** Validate the attributes and group membership of the created users.
 - **Checks:**
@@ -966,7 +964,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_user_tokens`
+## `test_user_tokens`
 
 - **Description:** Test token generation and usage for users.
 - **Checks:**
@@ -975,14 +973,14 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_users_api_read_list_success`
+## `test_users_api_read_list_success`
 
 - **Description:** Ensure users can be listed by an authenticated admin.
 - **Expected Outcome:** Admin user successfully lists all users, response contains 3 users.
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_users_api_read_list_fail`
+## `test_users_api_read_list_fail`
 
 - **Description:** Validate API responses for unauthorized or restricted user actions.
 - **Checks:**
@@ -992,7 +990,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_users_api_create_success`
+## `test_users_api_create_success`
 
 - **Description:** Validate user creation via API.
 - **Checks:**
@@ -1003,7 +1001,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_users_api_create_fail`
+## `test_users_api_create_fail`
 
 - **Description:** Validate errors and constraints during user creation.
 - **Checks:**
@@ -1018,7 +1016,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_users_api_read_detail_success`
+## `test_users_api_read_detail_success`
 
 - **Description:** Validate reading user details.
 - **Checks:**
@@ -1027,7 +1025,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_users_api_read_detail_fail`
+## `test_users_api_read_detail_fail`
 
 - **Description:** Validate errors when reading user details.
 - **Checks:**
@@ -1038,7 +1036,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_users_api_update_success`
+## `test_users_api_update_success`
 
 - **Description:** Test updating users with valid input.
 - **Checks:**
@@ -1047,7 +1045,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_users_api_update_fail`
+## `test_users_api_update_fail`
 
 - **Description:** Validate errors when updating user details.
 - **Checks:**
@@ -1064,7 +1062,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_users_api_me_success`
+## `test_users_api_me_success`
 
 - **Description:** Test reading own user details.
 - **Checks:**
@@ -1072,7 +1070,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_users_api_me_fail`
+## `test_users_api_me_fail`
 
 - **Description:** Validate errors when reading own user details.
 - **Checks:**
@@ -1081,7 +1079,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_users_api_reset_password_success`
+## `test_users_api_reset_password_success`
 
 - **Description:** Test initiating the password reset process with valid input.
 - **Checks:**
@@ -1091,7 +1089,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_users_api_reset_password_fail`
+## `test_users_api_reset_password_fail`
 
 - **Description:** Validate errors and edge cases for initiating the password reset process.
 - **Checks:**
@@ -1102,7 +1100,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_users_api_reset_password_confirm_success`
+## `test_users_api_reset_password_confirm_success`
 
 - **Description:** Test confirming the password reset process with valid input.
 - **Checks:**
@@ -1112,7 +1110,7 @@ Here is the markdown structure for the `GameTests` class based on the provided c
 
 <div style="text-align: right;"><a style="margin-left: auto" href="#index">Return to Index</a></div>
 
-### `test_users_api_reset_password_confirm_fail`
+## `test_users_api_reset_password_confirm_fail`
 
 - **Description:** Validate errors for confirming the password reset process.
 - **Checks:**
