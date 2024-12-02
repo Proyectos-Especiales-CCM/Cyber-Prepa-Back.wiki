@@ -9,10 +9,10 @@
 
 # Index
 
-1. [Structure of the project](Structure.md)
-2. [Development Setup](Development-Setup.md)
-3. [Database Changes](Database-Changes.md)
-4. [Tests Guide](Tests.md)
-5. [Tests Cases description](Test-Cases.md)
-6. [How to Contribute](Contribute.md)
-7. [Deployment Guide](Deployment.md)
+1. [Structure of the project](Structure)
+2. [Development Setup](Development-Setup)
+3. [Database Changes](Database-Changes)
+4. [Tests Guide](Tests)
+5. [Tests Cases description](Test-Cases)
+6. [How to Contribute](Contribute)
+7. [Deployment Guide](Deployment)
