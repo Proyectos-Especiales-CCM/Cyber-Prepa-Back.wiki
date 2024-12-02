@@ -37,6 +37,10 @@ If already working on a remote branch, you can pull the latest changes from it a
 git checkout -b <branch-name> origin/<branch-name>
 ```
 
+This naming convention will help us keep track of the changes and the status of the project. But also, IDEs like VSCode will gather together branches with the same prefix, just like a folder structure.
+
+![Visual Studio Code branches view example  ](images/branches_view_vs_code.png)
+
 # To commit and push your changes
 
 Add your changes to the staging area, commit them with a meaningful message (try to relate your commits to an issue) and push them to the repo.
