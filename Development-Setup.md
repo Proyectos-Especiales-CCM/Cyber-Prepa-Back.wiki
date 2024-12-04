@@ -26,20 +26,20 @@ By default if the project is run with the `DEBUG` environment variable set to `T
 
 ## Linux and MacOS
 
-## 1. **Optional** Create a virtual environment to isolate the project dependencies
+### 1. **Optional** Create a virtual environment to isolate the project dependencies
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 ```
 
-## 2. Install the project dependencies
+### 2. Install the project dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## 3. Generate the `.env` file variables
+### 3. Generate the `.env` file variables
 
 **Sample minimalistic .env file**:
 
@@ -90,15 +90,18 @@ SUPABASE_URL=https://projecturl.supabase.co
 SUPABASE_KEY=supabaseserviceapikey
 ```
 
-## 4. Run migrations
+### 4. Run migrations and create a superuser
 
 Create the database schema by running the migrations:
 
 ```bash
 python3 manage.py migrate
+python3 manage.py checksuperuserexists
 ```
 
-## 5. Run the project
+The checksuperuserexists command will check if a superuser exists, if not, it will create one with the following credentials: `admin@example.com` and `admin`.
+
+### 5. Run the project
 
 ```bash
 python3 manage.py runserver
@@ -106,20 +109,20 @@ python3 manage.py runserver
 
 ## Windows
 
-## 1. **Optional** Create a virtual environment to isolate the project dependencies with PowerShell
+### 1. **Optional** Create a virtual environment to isolate the project dependencies with PowerShell
 
 ```powershell
 py -m venv .venv
 .\.venv\Scripts\activate
 ```
 
-## 2. Install the project dependencies at the python environment
+### 2. Install the project dependencies at the python environment
 
 ```powershell
 pip install -r requirements.txt
 ```
 
-## 3. Generate the `.env` file variables to run the project
+### 3. Generate the `.env` file variables to run the project
 
 **Sample minimalistic .env file**:
 
@@ -170,15 +173,18 @@ SUPABASE_URL=https://projecturl.supabase.co
 SUPABASE_KEY=supabaseserviceapikey
 ```
 
-## 4. Run migrations and create the database schema
+### 4. Create database and superuser
 
 Create the database schema by running the migrations:
 
 ```powershell
 py manage.py migrate
+py manage.py checksuperuserexists
 ```
 
-## 5. Run the development server
+The checksuperuserexists command will check if a superuser exists, if not, it will create one with the following credentials: `admin@example.com` and `admin`.
+
+### 5. Run the development server
 
 ```powershell
 py manage.py runserver
